@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/auto_src.dir/main.cpp.o CMakeFiles/auto_src.dir/src/xlog.cpp.o CMakeFiles/auto_src.dir/src/xtest.cc.o CMakeFiles/auto_src.dir/src/xthread.cc.o -o auto_src 

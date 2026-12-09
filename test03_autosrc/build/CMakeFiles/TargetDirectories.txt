@@ -1,0 +1,3 @@
+/home/lubo/workspace/CmakeLearn/test03_autosrc/build/CMakeFiles/auto_src.dir
+/home/lubo/workspace/CmakeLearn/test03_autosrc/build/CMakeFiles/edit_cache.dir
+/home/lubo/workspace/CmakeLearn/test03_autosrc/build/CMakeFiles/rebuild_cache.dir
