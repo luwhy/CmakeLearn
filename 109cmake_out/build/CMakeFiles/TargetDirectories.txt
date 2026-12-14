@@ -1,0 +1,4 @@
+/home/lubo/workspace/CmakeLearn/109cmake_out/build/CMakeFiles/xlog.dir
+/home/lubo/workspace/CmakeLearn/109cmake_out/build/CMakeFiles/test_xlog.dir
+/home/lubo/workspace/CmakeLearn/109cmake_out/build/CMakeFiles/edit_cache.dir
+/home/lubo/workspace/CmakeLearn/109cmake_out/build/CMakeFiles/rebuild_cache.dir
