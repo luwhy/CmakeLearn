@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.20)
 project("auto_src")
+#默认是off
 set(CMAKE_VERBOSE_MAKEFILE ON)
+#或者cmake --build . -v
 set(BUILD_SHARED_LIBS OFF)
 set(INCLUDE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/include")
 include_directories(${INCLUDE_PATH})
