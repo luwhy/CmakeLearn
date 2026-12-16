@@ -1,0 +1,2 @@
+/home/lubo/workspace/CmakeLearn/201cmake_if/build/CMakeFiles/edit_cache.dir
+/home/lubo/workspace/CmakeLearn/201cmake_if/build/CMakeFiles/rebuild_cache.dir

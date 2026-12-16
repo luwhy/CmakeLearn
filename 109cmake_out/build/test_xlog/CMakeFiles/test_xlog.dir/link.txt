@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_xlog.dir/test_xlog.cpp.o -o ../../bin/test_xlog   -L/home/lubo/workspace/CmakeLearn/109cmake_out/test_xlog/../xlog/build  -Wl,-rpath,/home/lubo/workspace/CmakeLearn/109cmake_out/test_xlog/../xlog/build ../../lib/libxlog.a 

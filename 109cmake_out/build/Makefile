@@ -126,7 +126,7 @@ xlog: cmake_check_build_system
 
 # fast build rule for target.
 xlog/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/xlog.dir/build.make CMakeFiles/xlog.dir/build
+	$(MAKE) $(MAKESILENT) -f xlog/CMakeFiles/xlog.dir/build.make xlog/CMakeFiles/xlog.dir/build
 .PHONY : xlog/fast
 
 #=============================================================================
@@ -139,56 +139,8 @@ test_xlog: cmake_check_build_system
 
 # fast build rule for target.
 test_xlog/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_xlog.dir/build.make CMakeFiles/test_xlog.dir/build
+	$(MAKE) $(MAKESILENT) -f test_xlog/CMakeFiles/test_xlog.dir/build.make test_xlog/CMakeFiles/test_xlog.dir/build
 .PHONY : test_xlog/fast
-
-test_xlog/test_xlog.o: test_xlog/test_xlog.cpp.o
-.PHONY : test_xlog/test_xlog.o
-
-# target to build an object file
-test_xlog/test_xlog.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_xlog.dir/build.make CMakeFiles/test_xlog.dir/test_xlog/test_xlog.cpp.o
-.PHONY : test_xlog/test_xlog.cpp.o
-
-test_xlog/test_xlog.i: test_xlog/test_xlog.cpp.i
-.PHONY : test_xlog/test_xlog.i
-
-# target to preprocess a source file
-test_xlog/test_xlog.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_xlog.dir/build.make CMakeFiles/test_xlog.dir/test_xlog/test_xlog.cpp.i
-.PHONY : test_xlog/test_xlog.cpp.i
-
-test_xlog/test_xlog.s: test_xlog/test_xlog.cpp.s
-.PHONY : test_xlog/test_xlog.s
-
-# target to generate assembly for a file
-test_xlog/test_xlog.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_xlog.dir/build.make CMakeFiles/test_xlog.dir/test_xlog/test_xlog.cpp.s
-.PHONY : test_xlog/test_xlog.cpp.s
-
-xlog/xlog.o: xlog/xlog.cpp.o
-.PHONY : xlog/xlog.o
-
-# target to build an object file
-xlog/xlog.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/xlog.dir/build.make CMakeFiles/xlog.dir/xlog/xlog.cpp.o
-.PHONY : xlog/xlog.cpp.o
-
-xlog/xlog.i: xlog/xlog.cpp.i
-.PHONY : xlog/xlog.i
-
-# target to preprocess a source file
-xlog/xlog.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/xlog.dir/build.make CMakeFiles/xlog.dir/xlog/xlog.cpp.i
-.PHONY : xlog/xlog.cpp.i
-
-xlog/xlog.s: xlog/xlog.cpp.s
-.PHONY : xlog/xlog.s
-
-# target to generate assembly for a file
-xlog/xlog.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/xlog.dir/build.make CMakeFiles/xlog.dir/xlog/xlog.cpp.s
-.PHONY : xlog/xlog.cpp.s
 
 # Help Target
 help:
@@ -200,12 +152,6 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... test_xlog"
 	@echo "... xlog"
-	@echo "... test_xlog/test_xlog.o"
-	@echo "... test_xlog/test_xlog.i"
-	@echo "... test_xlog/test_xlog.s"
-	@echo "... xlog/xlog.o"
-	@echo "... xlog/xlog.i"
-	@echo "... xlog/xlog.s"
 .PHONY : help
 
 
