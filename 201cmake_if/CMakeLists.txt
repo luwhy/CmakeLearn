@@ -49,3 +49,44 @@ if("1234")
 else()
     message("\"1234\" is FALSE")
 endif()
+
+if( 1 AND 2 )
+    message("1 AND 2 is TRUE")
+endif()
+
+if(NOT 1)
+    message("NOT 1 is TRUE")
+else()
+    message("NOT 1 is FALSE")
+endif()
+
+if(ON OR OFF)
+    message("ON OR OFF is TRUE")
+endif()
+
+#一元判断、二元判断
+
+set(VARDEF OFF)
+if(DEFINED VARDEF)
+    message("VARDEF is defined")
+endif() 
+if(VARDEF)
+    message("VARDEF is true")
+else()
+    message("VARDEF is false")
+endif()
+
+set(VAR1 123)
+if(VAR1 EQUAL "123")
+    message("VAR1 EQUAL 123 is TRUE")
+endif()
+
+set(VAR2 "TEST")
+if(VAR2 STREQUAL "TEST")
+    message("VAR2 STREQUAL TEST is TRUE")
+endif()
+
+#正则表达式使用
+if(VAR2 MATCHES "TE")
+    message("VAR2 MATCHES TE is TRUE")
+endif()
