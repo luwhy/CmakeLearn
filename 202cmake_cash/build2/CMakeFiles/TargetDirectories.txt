@@ -1,0 +1,6 @@
+/home/lubo/workspace/CmakeLearn/202cmake_cash/build2/CMakeFiles/edit_cache.dir
+/home/lubo/workspace/CmakeLearn/202cmake_cash/build2/CMakeFiles/rebuild_cache.dir
+/home/lubo/workspace/CmakeLearn/202cmake_cash/build2/sub1/CMakeFiles/edit_cache.dir
+/home/lubo/workspace/CmakeLearn/202cmake_cash/build2/sub1/CMakeFiles/rebuild_cache.dir
+/home/lubo/workspace/CmakeLearn/202cmake_cash/build2/sub2/CMakeFiles/edit_cache.dir
+/home/lubo/workspace/CmakeLearn/202cmake_cash/build2/sub2/CMakeFiles/rebuild_cache.dir

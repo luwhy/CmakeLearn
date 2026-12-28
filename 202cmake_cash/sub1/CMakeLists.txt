@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.20)
+project(sub1)
+set(sub1_VAR "sub1 var")
+message("in sub1")
+message("VAR1 = ${VAR1}")
+message("VAR_NORMAL = ${VAR_NORMAL}")
