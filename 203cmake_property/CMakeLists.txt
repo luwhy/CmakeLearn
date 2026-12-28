@@ -59,3 +59,35 @@ set_property(GLOBAL APPEND_STRING PROPERTY TEST_APPEND_STRING "append_string 001
 set_property(GLOBAL APPEND_STRING PROPERTY TEST_APPEND_STRING "append_string 002")
 get_property(val GLOBAL PROPERTY TEST_APPEND_STRING)
 message("TEST_APPEND_STRING = ${val}")
+
+#目录属性
+set_property(DIRECTORY . PROPERTY DIR1 "dir001")
+get_property(VAR DIRECTORY . PROPERTY DIR1)
+message("VAR = ${VAR}")
+get_property(VAR2 DIRECTORY sub1 PROPERTY DIR1)
+message("VAR2 = ${VAR2}")
+
+set_property(SOURCE main.cpp PROPERTY S1 "s1 value")
+get_property(VAR3 SOURCE main.cpp PROPERTY S1)
+message("VAR3 = ${VAR3}")
+
+#cmake传递变量给C++
+#CMAKE 预制属性 COMPILE_DEFINITIONS -DPARA1 1234
+set_property(SOURCE main.cpp PROPERTY COMPILE_DEFINITIONS "PARA1=1234")
+add_executable(${PROJECT_NAME} main.cpp)
+
+
+#cmake目标属性，目标必须已经存在
+set_property(TARGET ${PROJECT_NAME} PROPERTY TVAR "tval")
+get_property(var TARGET ${PROJECT_NAME} PROPERTY TVAR)
+message("TVAR= ${var}")
+#给C++传递宏
+set_property(TARGET ${PROJECT_NAME} PROPERTY COMPILE_DEFINITIONS "PARA2=\"test_para2\"")
+set_property(TARGET ${PROJECT_NAME} APPEND PROPERTY COMPILE_DEFINITIONS "PARA3=\"TETST_3\"")
+
+
+#打印目标属性
+include(CMakePrintHelpers)
+#还是要先获取当前的范围
+cmake_print_properties(TARGETS ${PROJECT_NAME} 
+                        PROPERTIES COMPILE_DEFINITIONS TVAR)

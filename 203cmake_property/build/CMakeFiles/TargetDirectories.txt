@@ -1,3 +1,4 @@
+/home/lubo/workspace/CmakeLearn/203cmake_property/build/CMakeFiles/cmake_property.dir
 /home/lubo/workspace/CmakeLearn/203cmake_property/build/CMakeFiles/edit_cache.dir
 /home/lubo/workspace/CmakeLearn/203cmake_property/build/CMakeFiles/rebuild_cache.dir
 /home/lubo/workspace/CmakeLearn/203cmake_property/build/sub1/CMakeFiles/edit_cache.dir
