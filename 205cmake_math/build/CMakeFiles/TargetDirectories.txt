@@ -1,0 +1,2 @@
+/home/lubo/workspace/CmakeLearn/205cmake_math/build/CMakeFiles/edit_cache.dir
+/home/lubo/workspace/CmakeLearn/205cmake_math/build/CMakeFiles/rebuild_cache.dir
